@@ -1,0 +1,88 @@
+Onno W. Purbo
+Dari Wikipedia bahasa Indonesia, ensiklopedia bebas
+Loncat ke navigasiLoncat ke pencarian
+
+Gaya atau nada penulisan artikel ini tidak mengikuti gaya dan nada penulisan ensiklopedis yang diberlakukan di Wikipedia. Bantulah memperbaikinya berdasarkan panduan penulisan artikel. (Pelajari cara dan kapan saatnya untuk menghapus pesan templat ini)
+
+Artikel biografi ini ditulis seperti sebuah resume. Tolong bantu perbaiki agar netral dan ensiklopedis. (Agustus 2021)
+Onno Widodo Purbo
+Muh.yunus-owp-09-2003.jpg
+Muhammad Yunus dan Onno W. Purbo saat di Harvard pada September 2003.
+Lahir	Onno Widodo Purbo
+17 Agustus 1962 (umur 59)
+Bendera Indonesia Bandung, Jawa Barat, Indonesia
+Kebangsaan	Indonesia
+Nama lain	Onno W. Purbo
+Dikenal atas	Pakar teknologi informasi Indonesia
+Onno Widodo Purbo (lahir 17 Agustus 1962) adalah seorang tokoh dan pakar di bidang teknologi informasi asal Indonesia.[1] Selain pakar, Onno juga dikenal sebagai penulis, pendidik, dan pembicara seminar.[1] Sebagai aktivis Onno dikenal dalam upayanya memperjuangkan Linux. Karya inovatifnya diantaranya adalah Wajanbolic, sebagai upaya koneksi internet murah tanpa kabel dan RT/RW-Net sebagai jaringan komputer swadaya masyarakat untuk menyebarkan internet murah, serta penerapan Open BTS[1][2]
+
+Ia memulai pendidikan akademis di ITB pada jurusan Teknik Elektro pada tahun 1981 dan lulus dengan predikat wisudawan terbaik, kemudian melanjutkan studi ke Kanada dengan beasiswa dari PAUME.
+
+Ia juga aktif menulis dalam bidang teknologi informasi media, seminar, konferensi nasional maupun internasional dan percaya filosofi copyleft (sumber terbuka), banyak tulisannya dipublikasi secara gratis di internet.[1][3][4] Sebagai pakar teknologi Onno hanya menggunakan netbook dan telepon seluler Android merek lokal.[1]
+
+Pada bulan November 2020, ia menerima penghargaan Postel Service Award dari Internet Society. Postel Service Award diberikan kepada Onno karena telah memberikan kontribusi luar biasa bagi perkembangan teknologi Internet di Indonesia.[5]
+
+
+Daftar isi
+1	Riwayat pendidikan
+2	Penghargaan
+3	Peristiwa penting
+4	Karya
+4.1	Distro Linux
+4.2	Publikasi internasional
+4.3	Buku
+4.4	Tulisan bebas yang dipublikasi di internet
+5	Lihat pula
+6	Referensi
+7	Pranala luar
+Riwayat pendidikan[sunting | sunting sumber]
+Onno W. Purbo muda lulus dari Jurusan Teknik Elektro, Institut Teknologi Bandung, pada tahun 1987. Ia mengajukan skripsi berjudul "Perancangan dan implementasi rangkaian RS232C 8 kanal & program untuk praktikum" dengan bimbingan Prof. DR. Samaun Samadikun[6] dan Dr. Adang Suwandi. Dua tahun kemudian, pada tahun 1989, ia menyelesaikan pendidikan pasca sarjana di McMaster University, Kanada di bidang Semi Konduktor Laser. Tesis yang diajukan adalah "Numerical models for degenerate and heterostructure semiconductor diodes" di bawah bimbingan Prof. Dr. D.T. Cassidy dan Prof. DR. S.H. Chisholm.[7]
+
+Lima tahun kemudian, ia mendapat gelar Ph.D dari Universitas Waterloo, Kanada, di bidang Teknologi Rangkaian Terintegrasi untuk satelit, dengan mengajukan tesis "Studies on Polysilicon Emitter Transistors made on Zone-Melting-Recrystallized Silicon-on-Insulator" di bawah bimbingan Prof. Dr. C.R. Selvakumar.[8]
+
+Penghargaan[sunting | sunting sumber]
+
+Onno Purbo bersama Jenderal Budiman dalam pemaparan kerjasama TNI-AD dan Universitas Surya.
+Menerima beberapa penghargaan / pengakuan tingkat nasional dan internasional, seperti berikut ini:
+
+1987, Lulusan Terbaik, Jurusan Teknik Elektro, Institut Teknologi Bandung.
+1992, Masuk dalam buku "American Men and Women of Science", R.R.Bowker, New York (Amerika Serikat).
+1994, Profil Peneliti, KOMPAS 26 Desember 1994.
+1996, Menerima "Adhicipta Rekayasa", dari Persatuan Insinyur Indonesia.[9]
+1997, Menerima "ASEAN Outstanding Engineering Achievement Award", dari ASEAN Federation of Engineering Organization (AFEO)
+2000, Masuk dalam buku "Indonesia Abad XXI: Di Tengah Kepungan Perubahan Global", Editor Ninok Leksono, KOMPAS.
+2000, Award for Indonesian Internet Figure, KADIN Telematika Award.
+2002, Eisenhower Fellow, dari Eisenhower Fellowship (Amerika Serikat).[10]
+2003, Sabbatical Award, dari International Development Research Center (IDRC) (Kanada).[11]
+2005, Ashoka Senior Fellow, dari Ashoka (Amerika Serikat).[12]
+2008, Menerima "Gadget Award Exclusive Appreciation", dari Majalah Gadget.
+2008, Menerima "IGOS Summit 2 Award", dari Menkominfo "Atas Semangat dan Perjuangan menyebarluaskan pemanfaatan Open Source di Indonesia.
+2008, Masuk dalam buku "Indonesia 100 Innovators", Business Innovation Center.[13]
+2008, Menerima Gelar "Pahlawan Generasi Masa Kini" dari Modernisator.
+2009, Indigo Fellow: Digital Community Fellow, dari PT Telekomunikasi Indonesia.[14]
+2009, Anugerah "TIRTO ADHI SOERJO" kategori Pelopor / Pemulai, dari Indonesia Buku.[15]
+2009, Anugerah "Competency Award 2009" dari Badan Nasional Sertifikasi Profesi (BNSP).[16]
+2010, Anugerah "Tasrif Award" dari Aliansi Jurnalis Independen (AJI).[17]
+2014, Ganesha Innovation Championship Awards (GICA) 2014 [18]
+2015, Menerima PIAGAM INTERNET Dalam MUNAS APJII VIII 2015.[butuh rujukan]
+2016, Menerima "Lifetime Achievement Award", dari KOMPASIANA..[butuh rujukan]
+2016, Menerima "Nugraha", dari ORGANISASI AMATIR RADIO INDONESIA (ORARI).[butuh rujukan]
+2017, Menerima "MASTEL Award" kategori Community Development, dari Masyarakat Telematika (MASTEL).[butuh rujukan]
+2020, Menerima "Postel Service Award" dari Internet Society.[5]
+2020, Menerima "JDCN +Jakarta Award 2020: Category Innovation and Technology" dari Jakarta Development Collaboration Network.[19]
+Peristiwa penting[sunting | sunting sumber]
+Mei 1998, memimpin penulisan naskah "Kerangka Konseptual: Nusantara 21" di Yayasan Litbang Telekomunikasi Informatika (YLTI).
+1999-2000, kepala Perpustakaan Pusat[20] Institut Teknologi Bandung (ITB).
+Mantan Dosen Institut Teknologi Bandung, sejak Februari 2000. Berdasarkan SK Mendiknas No. 533/K01.2/KP.04.2/SK/2000 tanggal 28 Februari 2000 tentang Pemberhentian dengan Hormat sebagai Pegawai Negeri Sipil ditandatangani oleh Prof.Dr.Ir. Djoko Santoso M.Sc. a.n. MENDIKNAS.
+Memberi Workshop Internet Wireless dan VoIP di beberapa negara, seperti, Afrika Selatan, Amerika Serikat, Bangladesh, Bhutan, Cambodia, Denmark, Laos, India, Malaysia, Nepal, Thailand, Timor Leste, dan Tunisia.[21]
+Menjadi anggota advisory board pada beberapa organisasi nasional & Internasional, seperti,
+Masyarakat Telematika (Mastel), 2006.[22]
+UNDP Asia-Pacific Development Information Programme (APDIP), 2006.[23]
+Pernah menjabat di pengurusan ORARI Lokal dan Daerah Jawa Barat maupun Jakarta.
+Sejak tahun 2006, menjadi koordinator bagian Pendidikan & Latihan (Diklat) di pengurus ORARI Pusat yang materinya dihosting di beberapa situs di Internet.[24]
+Sejak 17 Juli 2006 bergabung dengan Wikipedia Indonesia dengan nama pengguna Onnowpurbo
+Sejak tahun 2007, membina Kelompok Remaja Melek IT (Kerm.IT) di lingkungan Kemayoran, Jakarta Pusat.
+Sejak September 2008 aktif sebagai Qualified Trainer di Wireless University untuk memberikan training teknologi internet nirkabel di seluruh dunia.
+2011 - 2016, aktif mengajar di STKIP Surya, Summarecon Serpong, Tangerang.
+2013 - 2016, aktif juga mengajar di Surya University, Summarecon Serpong, Tangerang. Surya University merupakan research based university yang didirikan oleh tokoh pendidikan dan fisikawan Yohanes Surya.
+Sejak 2017, aktif mengajar Paska Sarjana di IIB Darmajaya, Lampung.
